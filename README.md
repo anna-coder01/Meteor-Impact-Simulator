@@ -1,3 +1,9 @@
+
+
+https://github.com/user-attachments/assets/9de7cc58-1ca2-4b53-b198-ff6461bcbdd8
+
+> **Want to see everything?** This video only shows a quick preview. [Play Meteor Impact Simulator on Game Jolt](https://gamejolt.com/games/meteor-impact-simulator/1115775) to test all the planets, custom meteor sizes, and full impact features!
+
 # Meteor Impact Simulator
 
 Meteor Impact Simulator is a space-themed simulation game that lets you experiment with meteor impacts on different planets. Choose a planet, customize the size of your meteor, and launch it to witness the effects of a cosmic collision. Experiment with meteors of different sizes and discover how they impact planetary surfaces.
@@ -24,7 +30,3 @@ All original code, design, and original assets in this game are licensed under t
 
 **Exception**  
 Some audio and video assets are used under separate third-party licenses and are excluded from this Creative Commons license.
-
-## Play the Game
-
-[Play Meteor Impact Simulator on Game Jolt](https://gamejolt.com/games/meteor-impact-simulator/1115775)
