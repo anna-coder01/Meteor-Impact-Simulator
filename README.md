@@ -28,6 +28,3 @@ Some audio and video assets are used under separate third-party licenses and are
 ## Play the Game
 
 [Play Meteor Impact Simulator on Game Jolt](https://gamejolt.com/games/meteor-impact-simulator/1115775)
-
----
-`#scifi` `#action` `#arcade`
